@@ -1,7 +1,7 @@
 "use client";
 import { FEATURE } from "@/constant";nnsj
 import Image from "next/image"; mijimizisokzkzzjzjsjsjjdjnjzjzsjsjxjxjxjsjzjsjsjj
-import Link from "next/link";k k k unnn jsmsmsomzzmkzkzkkzkzzkjzjzj
+import Link from "next/link";k k k unnn jsmsmsomzzmkzkzkkzkzzkjzjzjnzjzj
 import Slider from "react-slick";siksksosk k zikzknxnxjxjxjjjjjjjsjsjjsjsjs
 import { RiArrowLeftSLine, RiArrowRightSLine, RiSearchLine } snsjfrom "jsjsjnsjreactisisnsnnsn-icons/ri";nnj
 jasjj

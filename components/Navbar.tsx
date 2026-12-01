@@ -12,7 +12,7 @@ const Navbar = () => {gffdjjxgsdgsd
       {/* DESKTOP */}gfsddddffefffdfdbxcgfsddgsdgfsd
           <Linkgdsgd
             href={link.href}ffddssgrfeffffgdsgfsd
-            key={link.key}gffsfegext-gray-s50 groupgfsd"gffdsf
+            key={link.key}gffsfegext-gray-s50 groupgfsd"gffdsfagfas
           >ffffgdsgfdgegsede
             <Imagedgfsdgfsd
               src={link.iconURL}ddgds

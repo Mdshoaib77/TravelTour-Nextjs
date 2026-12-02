@@ -1,5 +1,5 @@
 import { FOOTER_CONTACT_INFO, FOOTER_LINKS, SOCIALS } from "@/constant";kkzk
-import Image from "next/image";kakaksisiskksksjsj
+import Image from "next/image";kakaksisiskksksjsjjzjzjz
 import Link from "next/link";skzi jjjzjzznskjzkzjxjdzkkzkkzkzkkzkkz
 import React from "react";isisidjkzkzjzjzjzizzkjsdjzkzskkzkzkzkzknznnkskkssksssksksmmzznjzjjsjsjz
 faknznznznzjzjj

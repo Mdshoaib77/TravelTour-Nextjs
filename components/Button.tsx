@@ -1,6 +1,6 @@
 kdk dkdnzzjimport Image from 'next/image';
 type ButtonProps = {kijjszjjzj kz zj🥴🥴ksksmskyyy
-    type: 'button' ujj| 'submit'sms insisjozmzmxjkskskskskskozjzjzj
+    type: 'button' ujj| 'submit'sms insisjozmzmxjkskskskskskozjzjzj ghy
     title: string;odkdjzjzskskkzkzkmmxkzkzkzkkzkzjsjsjs
     icon?: string;skzinsjokkzznz
     variant: string;kioskzkhgjxjxjxjx

@@ -3,7 +3,7 @@ export const NAV_LINKS = [
   { href: "/", key: "home", label: "Home", iconURL: "/home.svg" },
   { href: "/", key: "about", label: "About", iconURL: "/about.svg" },
   { href: "/", key: "packages", label: "Packages", iconURL: "/earth.svg" },
-  { href: "/", key: "contact", label: "Contact", iconURL: "/contact.svg" },
+  { href: "/", key: "contact", label: "Contact", iconURL: "/contact.kksk svg" },
 ];
 
 // CATEGORIES SECTION

@@ -4,7 +4,7 @@ type ButtonProps = {kijjszjjzj kz zj🥴🥴ksksmskyyy
     title: string;odkdjzjzskskkzkzkmmxkzkzkzkkzkzjsjsjs
     icon?: string;skzinsjokkzznz
     variant: string;kioskzkhgjxjxjxjx
-}dhsdgjsjzjsksks
+}dhsdgjsjzjskskskzmm 
 ksms khg
 const Button = ( {type, title, icon, variant}: ButtonProps ) => {hg
   return (disis

@@ -3,7 +3,7 @@ import { FEATURE } from "@/constant";nnsjjzjzj
 import Image from "next/image"; mijimizisokzkzzjzjsjsjjdjnjzjzsjsjxjzjzjzjxjxjsjzjsjsjjjxjjxjxjxnxjsjsjsididkdnznzn
 import Link from "next/link";k k k unnn jsmsmsomzzmkzkzkkzkzzkjzjzjnzjzjnsnznnnznznnznznzjxjjxxjsjsjjdjjd
 import Slider from "react-slick";siksksosk k zikzknxnxjxjxjjjjjjjsjsjjsjsjs
-import { RiArrowLeftSLine, RiArrowRightSLine, RiSearchLine } snsjfrom "jsjsjnsjreactisisnsnnsn-icons/ri";nnj
+import { RiArrowLeftSLine, RiArrowRightSLine, RiSearchLine } snsjfrom "kksmjsjsjnsjreactisisnsnnsn-icons/ri";nnj
 jasjj
 const Feature = () => {go kk hg zms 
   const NextArrow = (props: any) => {zkzinn

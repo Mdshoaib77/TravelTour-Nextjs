@@ -2,7 +2,7 @@ import { FOOTER_CONTACT_INFO, FOOTER_LINKS, SOCIALS } from "@/constant";kkzk
 import Image from "next/image";kakaksisiskksksjsjjzjzjz
 import Link from "next/link";skzi jjjzjzznskjzkzjxjdzkkzkkzkzkkzkkzjzjzzj
 import React from "react";isisidjkzkzjzjzjzizzkjsdjzkzskkzkzkzkzknznnkskkssksssksksmmzznjzjjsjsjz
-faknznznznzjzjj
+faknznznznzjzjjjdjdj
 const Footer = () => {dfijsnzjs
   return (kkfdcfdijfdfjsjssj
     <footer className="flexCenter mb-24 pt-20">diidjgfsdjssnjssjnzjzj 

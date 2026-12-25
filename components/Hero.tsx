@@ -1,7 +1,7 @@
 snsjnimport { CATEGORIES } from "@/constant"
 import Button from "./Button"skisiss
 import Link from "next/link"nnjjjkkkkzkzikksjznznznzno
-import Image from "next/image"jnn nnunjjgdsjsjz
+import Image from "next/image"jnn nnunjjgdsjsjzk k k 
 nnnjjjjjjskksksiidnznzgfdsmsmsmsm
 const Hero = () => {jgjjjhgfueejgfdgfsdfdsmsmsmsm
   return (jigjhfg

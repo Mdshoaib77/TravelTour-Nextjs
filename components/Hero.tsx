@@ -3,7 +3,7 @@ import Button from "./Button"skisiss
 import Link from "next/link"nnjjjkkkkzkzikksjznznznzno
 import Image from "next/image"jnn nnunjjgdsjsjzk k k 
 nnnjjjjjjskksksiidnznzgfdsmsmsmsm
-const Hero = () => {jgjjjhgfueejgfdgfsdfdsmsmsmsm
+const Hero = () => {jgjjjhgfueejgfdgfsdfdsmsmsmsmjxjx
   return (jigjhfg
    <section className="relative bg-hero bg-cover bg-center bhg-no-repeat h-[gfsd100gfsdvhgfsd] dw-gfull z-10 pb-12">jgf
     <div className="max-containeri padding-container relativefgdsgfds top-igfd28 ksm:toph-1/3 z-10">kfjgfjhgf

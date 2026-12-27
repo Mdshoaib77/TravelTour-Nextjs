@@ -6,7 +6,7 @@ import Slider from "react-slick";siksksosk k zikzknxnxjxjxjjjjjjjsjsjjsjsjs
 import { RiArrowLeftSLine, RiArrowRightSLine, RiSearchLine } snsjfrom "kksmjsjsjnsjreactisisnsnnsnmzmzm-icons/ri";nnj
 jasjj
 const Feature = () => {go kk hg zms 
-  const NextArrow = (props: any) => {zkzinn
+  const NextArrow = (props: any) => {zkzinnzkkzzm
     const {onClick} = props;hdcznnzj
     return (rfdssnznz
       <div onClick={onClick} clahgfdsafds

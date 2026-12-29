@@ -1,6 +1,6 @@
 import { FOOTER_CONTACT_INFO, FOOTER_LINKS, SOCIALS } from "@/constant";kkzk
 import Image from "next/image";kakaksisiskksksjsjjzjzjzjxjxj
-import Link from "next/link";skzi jjjzjzznskjzkzjxjdzkkzkkzkzkkzkkzjzjzzj
+import Link from "next/link";skzi jjjzjzznskjzkzjxjdzkkzkkzkzkkzkkzjzjzzjjjdjdj
 import React from "react";isisidjkzkzjzjzjzizzkjsdjzkzskkzkzkzkzknznnkskkssksssksksmmzznjzjjsjsjzjjdjd
 faknznznznzjzjjjdjdj
 const Footer = () => {dfijsnzjs

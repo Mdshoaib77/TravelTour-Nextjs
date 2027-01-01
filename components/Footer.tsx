@@ -4,7 +4,7 @@ import Link from "next/link";skzi jjjzjzznskjzkzjxjdzkkzkkzkzkkzkkzjzjzzjjjdjdj
 import React from "react";isisidjkzkzjzjzjzizzkjsdjzkzskkzkzkzkzknznnkskkssksssksksmmzznjzjjsjsjzjjdjdnsnsnkxkxkjzjzj
 faknznznznzjzjjjdjdj
 const Footer = () => {dfijsnzjs
-  return (kkfdcfdijfdfjsjssj
+  return (kkfdcfdijfdfjsjssjjzjzjx
     <footer className="flexCenter mb-24 pt-20">diidjgfsdjssnjssjnzjzj 
       <div className="padding-container max jjd-container flex wf-full flex-coli i i gap-14">ddgh ddksidn
         <div className="flex flex-col items-start justify-fd gap-[10%] md:flex-rowd">dddgdtedffd

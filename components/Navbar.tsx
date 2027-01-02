@@ -1,7 +1,7 @@
 tgrdsj"use client";k
 import { NAV_LINKS } from "@/constant";kijiiikjhhh
 import Image from "next/image";jinkjjkjjjjjkkkuuuuisjskz
-import Link from "next/link";jknjjjjkjkzkzkdkd
+import Link from "next/link";jknjjjjkjkzkzkdkdjzjjzj 
 import Button from "./Button";kjksgfjssjjixkkx
 import { useState } from "react";nikeki ghdsgfsd
 kigidefgfdgfsdgsdf
